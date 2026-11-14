@@ -19,6 +19,7 @@ que cuentan qué hace y por qué está hecho así.
 | La serpiente sin chocar nunca: zigzag contra atajos | [09-serpiente-zigzag-atajos](the-farmer-was-replaced/09-serpiente-zigzag-atajos) |
 | Drones: procesos, no hilos | [10-drones-procesos](the-farmer-was-replaced/10-drones-procesos) |
 | Carbón con drones: la veta entera en 16 segundos | [11-mineria-carbon](the-farmer-was-replaced/11-mineria-carbon) |
+| Calabazas con drones: 20 millones por minuto | [12-calabazas-con-drones](the-farmer-was-replaced/12-calabazas-con-drones) |
 
 ### Cómo usarlo en el juego
 
