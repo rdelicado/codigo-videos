@@ -21,6 +21,8 @@ que cuentan qué hace y por qué está hecho así.
 | Carbón con drones: la veta entera en 16 segundos | [11-mineria-carbon](the-farmer-was-replaced/11-mineria-carbon) |
 | Calabazas con drones: 20 millones por minuto | [12-calabazas-con-drones](the-farmer-was-replaced/12-calabazas-con-drones) |
 | Laberintos con drones: un dron por camino | [13-laberintos-con-drones](the-farmer-was-replaced/13-laberintos-con-drones) |
+| Un laberinto por dron: 3 millones de oro en un minuto | [14-un-laberinto-por-dron](the-farmer-was-replaced/14-un-laberinto-por-dron) |
+| Girasoles con 32 drones: el truco es esperarse | [15-girasoles-con-drones](the-farmer-was-replaced/15-girasoles-con-drones) |
 
 ### Cómo usarlo en el juego
 
