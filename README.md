@@ -26,6 +26,7 @@ que cuentan qué hace y por qué está hecho así.
 | Cactus con 32 drones: 33 millones de una sola cosecha | [16-cactus-con-drones](the-farmer-was-replaced/16-cactus-con-drones) |
 | El simulador y la clasificación: ¿tu programa mejora de verdad? | [17-simulador-y-clasificacion](the-farmer-was-replaced/17-simulador-y-clasificacion) |
 | Reinicio completo: un programa que lo desbloquea todo solo | [18-reinicio-completo](the-farmer-was-replaced/18-reinicio-completo) |
+| Hierro: a ciegas contra el imán | [19-mineria-hierro](the-farmer-was-replaced/19-mineria-hierro) |
 
 ### Cómo usarlo en el juego
 
