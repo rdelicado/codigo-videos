@@ -27,6 +27,7 @@ que cuentan qué hace y por qué está hecho así.
 | El simulador y la clasificación: ¿tu programa mejora de verdad? | [17-simulador-y-clasificacion](the-farmer-was-replaced/17-simulador-y-clasificacion) |
 | Reinicio completo: un programa que lo desbloquea todo solo | [18-reinicio-completo](the-farmer-was-replaced/18-reinicio-completo) |
 | Hierro: a ciegas contra el imán | [19-mineria-hierro](the-farmer-was-replaced/19-mineria-hierro) |
+| Arroz: capa a capa contra clear | [20-mineria-arroz](the-farmer-was-replaced/20-mineria-arroz) |
 
 ### Cómo usarlo en el juego
 
