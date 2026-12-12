@@ -31,6 +31,7 @@ que cuentan qué hace y por qué está hecho así.
 | Bambú al cuadrado: 121 de una caña | [21-mineria-bambu](the-farmer-was-replaced/21-mineria-bambu) |
 | El mapa del tesoro: 407 letras, 33 pasos | [22-mineria-mapa-tesoro](the-farmer-was-replaced/22-mineria-mapa-tesoro) |
 | Pitágoras encuentra el cuarzo: 3 medidas bastan | [23-mineria-cuarzo](the-farmer-was-replaced/23-mineria-cuarzo) |
+| Un cajón para cada hongo: de 37 a 70 | [24-mineria-hongos](the-farmer-was-replaced/24-mineria-hongos) |
 
 ### Cómo usarlo en el juego
 
