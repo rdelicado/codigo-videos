@@ -29,6 +29,8 @@ que cuentan qué hace y por qué está hecho así.
 | Hierro: a ciegas contra el imán | [19-mineria-hierro](the-farmer-was-replaced/19-mineria-hierro) |
 | Arroz: capa a capa contra clear | [20-mineria-arroz](the-farmer-was-replaced/20-mineria-arroz) |
 | Bambú al cuadrado: 121 de una caña | [21-mineria-bambu](the-farmer-was-replaced/21-mineria-bambu) |
+| El mapa del tesoro: 407 letras, 33 pasos | [22-mineria-mapa-tesoro](the-farmer-was-replaced/22-mineria-mapa-tesoro) |
+| Pitágoras encuentra el cuarzo: 3 medidas bastan | [23-mineria-cuarzo](the-farmer-was-replaced/23-mineria-cuarzo) |
 
 ### Cómo usarlo en el juego
 
